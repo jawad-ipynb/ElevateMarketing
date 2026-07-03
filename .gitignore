@@ -1,0 +1,28 @@
+# Build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+.vscode/
+
+# User files
+*.user
+*.suo
+
+# Logs
+*.log
+
+# SQL LocalDB
+*.mdf
+*.ldf
+
+# Node
+node_modules/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Environment
+.env

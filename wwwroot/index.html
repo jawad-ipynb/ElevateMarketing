@@ -1,0 +1,437 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elevate — Marketing Service Platform</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;400;600;800;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+    <div id="toast-container" aria-live="polite"></div>
+
+    <!-- NAVBAR -->
+    <nav id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo" onclick="showPage('home'); return false;">Elevate<span class="dot"></span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="active" data-nav>Home</a></li>
+                <li><a href="#features" data-nav>Features</a></li>
+                <li><a href="#plans" data-nav>Plans</a></li>
+                <li><a href="#media" data-nav>Media</a></li>
+                <li><a href="#contact" data-nav>Contact</a></li>
+            </ul>
+            <div class="nav-actions" id="navActions">
+                <button class="btn btn-ghost btn-sm" onclick="openModal('login')">Log In</button>
+                <button class="btn btn-primary btn-sm" onclick="openModal('register')">Get Started</button>
+            </div>
+            <button class="menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+                <i class="fas fa-bars" id="menuIcon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MAIN SITE -->
+    <main id="mainSite">
+
+        <section id="hero">
+            <div class="hero-bg"><canvas id="heroCanvas"></canvas></div>
+            <div class="hero-gradient"></div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Scale Your Brand with <span class="highlight">Precision Marketing</span></h1>
+                    <p>From strategy to execution, we deliver data-driven marketing campaigns that turn clicks into customers and impressions into revenue.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary btn-lg" onclick="openModal('register')"><i class="fas fa-rocket"></i> Start Free Trial</button>
+                        <a href="#plans" class="btn btn-outline-accent btn-lg" data-nav><i class="fas fa-tags"></i> View Plans</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div><div class="hero-stat-num" data-count="2400">0</div><div class="hero-stat-label">Active Clients</div></div>
+                        <div><div class="hero-stat-num" data-count="98">0</div><div class="hero-stat-label">Success Rate %</div></div>
+                        <div><div class="hero-stat-num" data-count="15">0</div><div class="hero-stat-label">Team Experts</div></div>
+                    </div>
+                </div>
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="hero-card hero-card-1">
+                        <div class="hero-card-icon" style="background:var(--accent-glow);color:var(--accent);"><i class="fas fa-chart-line"></i></div>
+                        <div class="hero-card-title">Campaign ROI</div>
+                        <div class="hero-card-desc">Last 30 days</div>
+                        <div class="hero-card-metric" style="color:var(--success);">+347%</div>
+                        <div class="mini-bar-chart">
+                            <div class="mini-bar" style="height:40%;animation-delay:0.1s;"></div>
+                            <div class="mini-bar" style="height:55%;animation-delay:0.2s;"></div>
+                            <div class="mini-bar" style="height:35%;animation-delay:0.3s;"></div>
+                            <div class="mini-bar" style="height:70%;animation-delay:0.4s;"></div>
+                            <div class="mini-bar" style="height:60%;animation-delay:0.5s;"></div>
+                            <div class="mini-bar" style="height:85%;animation-delay:0.6s;"></div>
+                            <div class="mini-bar" style="height:95%;animation-delay:0.7s;"></div>
+                        </div>
+                    </div>
+                    <div class="hero-card hero-card-2">
+                        <div class="hero-card-icon" style="background:var(--success-bg);color:var(--success);"><i class="fas fa-users"></i></div>
+                        <div class="hero-card-title">New Leads</div>
+                        <div class="hero-card-desc">This week</div>
+                        <div class="hero-card-metric">1,284</div>
+                    </div>
+                    <div class="hero-card hero-card-3">
+                        <div class="hero-card-icon" style="background:var(--accent-glow);color:var(--accent);"><i class="fas fa-bullseye"></i></div>
+                        <div class="hero-card-title">Active Campaigns</div>
+                        <div class="hero-card-desc">Running smoothly</div>
+                        <div class="hero-card-metric" style="color:var(--accent);">12</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="trust">
+            <div class="container">
+                <div class="trust-label">Trusted by industry leaders worldwide</div>
+                <div class="trust-logos">
+                    <span class="trust-logo">Meridian</span><span class="trust-logo">Vertex</span>
+                    <span class="trust-logo">NovaPulse</span><span class="trust-logo">ArcFlow</span>
+                    <span class="trust-logo">TerraSync</span><span class="trust-logo">Lumenix</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="features">
+            <div class="container">
+                <div class="features-header reveal">
+                    <div class="section-label" style="justify-content:center;">What We Offer</div>
+                    <h2 class="section-title">Everything You Need to Dominate</h2>
+                    <p class="section-desc">A complete marketing toolkit designed to help your business grow faster, smarter, and with measurable results at every step.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card reveal"><div class="feature-icon" style="background:var(--accent-glow);color:var(--accent);"><i class="fas fa-bullhorn"></i></div><h3>Multi-Channel Campaigns</h3><p>Launch synchronized campaigns across social media, email, search, and display from one unified dashboard.</p></div>
+                    <div class="feature-card reveal"><div class="feature-icon" style="background:var(--success-bg);color:var(--success);"><i class="fas fa-brain"></i></div><h3>AI-Powered Insights</h3><p>Machine learning analyzes audience behavior in real time, automatically optimizing ad spend and creative placement.</p></div>
+                    <div class="feature-card reveal"><div class="feature-icon" style="background:rgba(139,92,246,0.12);color:#a78bfa;"><i class="fas fa-image"></i></div><h3>Rich Media Management</h3><p>Upload, organize, and deploy images and videos across all channels with smart tagging and format conversion.</p></div>
+                    <div class="feature-card reveal"><div class="feature-icon" style="background:rgba(236,72,153,0.12);color:#f472b6;"><i class="fas fa-chart-pie"></i></div><h3>Advanced Analytics</h3><p>Customizable dashboards, cohort analysis, and exportable reports for stakeholder reviews.</p></div>
+                    <div class="feature-card reveal"><div class="feature-icon" style="background:rgba(59,130,246,0.12);color:#60a5fa;"><i class="fas fa-puzzle-piece"></i></div><h3>Seamless Integrations</h3><p>Connect with Shopify, WordPress, HubSpot, Google Analytics, and 50+ other tools via plug-and-play API.</p></div>
+                    <div class="feature-card reveal"><div class="feature-icon" style="background:rgba(251,146,60,0.12);color:#fb923c;"><i class="fas fa-shield-halved"></i></div><h3>Enterprise Security</h3><p>SOC 2 compliant with end-to-end encryption, role-based access, and complete audit logging.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="plans">
+            <div class="plans-bg-glow"></div>
+            <div class="container">
+                <div class="plans-header reveal">
+                    <div class="section-label" style="justify-content:center;">Pricing</div>
+                    <h2 class="section-title">Choose Your Growth Plan</h2>
+                    <p class="section-desc">Transparent pricing with no hidden fees. Every plan includes core marketing tools.</p>
+                    <div class="plans-toggle">
+                        <button class="active" onclick="toggleBilling('monthly', this)">Monthly</button>
+                        <button onclick="toggleBilling('yearly', this)">Yearly <span style="color:var(--success);font-size:11px;margin-left:4px;">-20%</span></button>
+                    </div>
+                </div>
+                <div class="plans-grid">
+                    <div class="plan-card reveal" data-plan="bronze">
+                        <span class="plan-badge badge-bronze"><i class="fas fa-medal"></i> Bronze</span>
+                        <div class="plan-name">Starter</div><div class="plan-desc">Perfect for small businesses getting started.</div>
+                        <div class="plan-price"><span class="plan-currency">$</span><span class="plan-amount" data-monthly="29" data-yearly="23">29</span><span class="plan-period">/mo</span></div>
+                        <div class="plan-divider"></div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> 3 Active Campaigns</li>
+                            <li><i class="fas fa-check"></i> 5,000 Email Sends/mo</li>
+                            <li><i class="fas fa-check"></i> Basic Analytics</li>
+                            <li><i class="fas fa-check"></i> 500 MB Storage</li>
+                            <li><i class="fas fa-check"></i> Email Support</li>
+                            <li class="disabled"><i class="fas fa-xmark"></i> AI Optimization</li>
+                            <li class="disabled"><i class="fas fa-xmark"></i> Custom Integrations</li>
+                            <li class="disabled"><i class="fas fa-xmark"></i> Dedicated Manager</li>
+                        </ul>
+                        <button class="btn btn-outline-accent" onclick="selectPlan('bronze')">Select Bronze</button>
+                    </div>
+                    <div class="plan-card featured reveal" data-plan="silver">
+                        <span class="plan-badge badge-silver"><i class="fas fa-star"></i> Silver</span>
+                        <div class="plan-name">Growth</div><div class="plan-desc">For growing brands needing more power.</div>
+                        <div class="plan-price"><span class="plan-currency">$</span><span class="plan-amount" data-monthly="79" data-yearly="63">79</span><span class="plan-period">/mo</span></div>
+                        <div class="plan-divider"></div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> 15 Active Campaigns</li>
+                            <li><i class="fas fa-check"></i> 50,000 Email Sends/mo</li>
+                            <li><i class="fas fa-check"></i> Advanced Analytics + Reports</li>
+                            <li><i class="fas fa-check"></i> 5 GB Storage</li>
+                            <li><i class="fas fa-check"></i> Priority Support</li>
+                            <li><i class="fas fa-check"></i> AI Optimization</li>
+                            <li class="disabled"><i class="fas fa-xmark"></i> Custom Integrations</li>
+                            <li class="disabled"><i class="fas fa-xmark"></i> Dedicated Manager</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="selectPlan('silver')">Select Silver</button>
+                    </div>
+                    <div class="plan-card reveal" data-plan="gold">
+                        <span class="plan-badge badge-gold"><i class="fas fa-crown"></i> Gold</span>
+                        <div class="plan-name">Enterprise</div><div class="plan-desc">Full-suite for established brands.</div>
+                        <div class="plan-price"><span class="plan-currency">$</span><span class="plan-amount" data-monthly="199" data-yearly="159">199</span><span class="plan-period">/mo</span></div>
+                        <div class="plan-divider"></div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Unlimited Campaigns</li>
+                            <li><i class="fas fa-check"></i> Unlimited Email Sends</li>
+                            <li><i class="fas fa-check"></i> Full Analytics + Cohort</li>
+                            <li><i class="fas fa-check"></i> 50 GB Storage</li>
+                            <li><i class="fas fa-check"></i> 24/7 Phone + Chat</li>
+                            <li><i class="fas fa-check"></i> AI Optimization</li>
+                            <li><i class="fas fa-check"></i> Custom Integrations + API</li>
+                            <li><i class="fas fa-check"></i> Dedicated Manager</li>
+                        </ul>
+                        <button class="btn btn-outline-accent" onclick="selectPlan('gold')">Select Gold</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="media">
+            <div class="container">
+                <div class="media-header reveal">
+                    <div class="section-label">Media Hub</div>
+                    <h2 class="section-title">Upload & Manage Your Assets</h2>
+                    <p class="section-desc">Drag and drop images and videos. Select files to attach to campaigns.</p>
+                </div>
+                <div class="media-layout reveal">
+                    <div>
+                        <div class="upload-zone" id="uploadZone">
+                            <input type="file" id="fileInput" multiple accept="image/*,video/*" aria-label="Upload files" />
+                            <div class="upload-icon"><i class="fas fa-cloud-arrow-up"></i></div>
+                            <h3>Drop files here or click to browse</h3>
+                            <p>Supports JPG, PNG, GIF, WebP, MP4, WebM — Max 50MB</p>
+                            <div class="upload-filters">
+                                <span class="filter-chip active" onclick="setFilter('all', this)">All</span>
+                                <span class="filter-chip" onclick="setFilter('image', this)">Images</span>
+                                <span class="filter-chip" onclick="setFilter('video', this)">Videos</span>
+                            </div>
+                        </div>
+                        <div class="selected-bar" id="selectedBar">
+                            <span class="selected-count"><span id="selectedCount">0</span> files selected</span>
+                            <div style="display:flex;gap:8px;">
+                                <button class="btn btn-success btn-sm" onclick="attachToCampaign()"><i class="fas fa-link"></i> Attach</button>
+                                <button class="btn btn-danger btn-sm" onclick="deleteSelectedMedia()"><i class="fas fa-trash"></i> Delete</button>
+                                <button class="btn btn-ghost btn-sm" onclick="clearSelection()"><i class="fas fa-xmark"></i> Clear</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div><div class="media-gallery" id="mediaGallery"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <div class="container">
+                <div class="testimonials-header reveal">
+                    <div class="section-label" style="justify-content:center;">Testimonials</div>
+                    <h2 class="section-title">Loved by Marketing Teams</h2>
+                    <p class="section-desc">See how businesses grow with Elevate.</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card reveal"><div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="testimonial-text">"Elevate transformed our ad strategy. 312% increase in qualified leads within two months."</p><div class="testimonial-author"><img src="https://picsum.photos/seed/person1/88/88.jpg" alt="Sarah Chen" class="testimonial-avatar" /><div><div class="testimonial-name">Sarah Chen</div><div class="testimonial-role">VP Marketing, Meridian Tech</div></div></div></div>
+                    <div class="testimonial-card reveal"><div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><p class="testimonial-text">"AI optimization alone paid for our Gold plan ten times over. It reallocates budget to best-performing channels daily."</p><div class="testimonial-author"><img src="https://picsum.photos/seed/person2/88/88.jpg" alt="Marcus Rivera" class="testimonial-avatar" /><div><div class="testimonial-name">Marcus Rivera</div><div class="testimonial-role">CEO, NovaPulse Digital</div></div></div></div>
+                    <div class="testimonial-card reveal"><div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i></div><p class="testimonial-text">"Bronze plan gave us everything to go from zero online presence to 10K monthly visitors in four months."</p><div class="testimonial-author"><img src="https://picsum.photos/seed/person3/88/88.jpg" alt="Emily Nakamura" class="testimonial-avatar" /><div><div class="testimonial-name">Emily Nakamura</div><div class="testimonial-role">Founder, Bloom Studio</div></div></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <div class="reveal"><div class="section-label">Get in Touch</div><h2 class="section-title">Ready to Elevate Your Marketing?</h2></div>
+                <div class="contact-layout reveal">
+                    <div class="contact-info">
+                        <h3>Let's Talk Strategy</h3>
+                        <p>Have questions about our plans or need a custom solution? Our team is ready to help.</p>
+                        <div class="contact-detail"><div class="contact-detail-icon"><i class="fas fa-envelope"></i></div><div><div class="contact-detail-label">Email</div><div class="contact-detail-value">hello@elevate.marketing</div></div></div>
+                        <div class="contact-detail"><div class="contact-detail-icon"><i class="fas fa-phone"></i></div><div><div class="contact-detail-label">Phone</div><div class="contact-detail-value">+1 (555) 234-5678</div></div></div>
+                        <div class="contact-detail"><div class="contact-detail-icon"><i class="fas fa-location-dot"></i></div><div><div class="contact-detail-label">Office</div><div class="contact-detail-value">350 Fifth Avenue, New York, NY 10118</div></div></div>
+                        <div class="contact-detail"><div class="contact-detail-icon"><i class="fas fa-clock"></i></div><div><div class="contact-detail-label">Hours</div><div class="contact-detail-value">Mon–Fri, 9 AM – 6 PM EST</div></div></div>
+                    </div>
+                    <form class="contact-form" id="contactForm" onsubmit="handleContact(event)">
+                        <div class="form-row">
+                            <div class="form-group"><label for="contactName">Full Name</label><input type="text" id="contactName" placeholder="John Doe" required /><div class="form-error">Please enter your name</div></div>
+                            <div class="form-group"><label for="contactEmail">Email</label><input type="email" id="contactEmail" placeholder="john@company.com" required /><div class="form-error">Please enter a valid email</div></div>
+                        </div>
+                        <div class="form-group"><label for="contactSubject">Subject</label><select id="contactSubject" required><option value="">Select a topic...</option><option value="plans">Plan Inquiry</option><option value="demo">Request a Demo</option><option value="support">Technical Support</option><option value="partnership">Partnership</option><option value="other">Other</option></select><div class="form-error">Please select a subject</div></div>
+                        <div class="form-group"><label for="contactMessage">Message</label><textarea id="contactMessage" placeholder="Tell us about your project..." required></textarea><div class="form-error">Please enter your message</div></div>
+                        <button type="submit" class="btn btn-primary btn-lg" style="width:100%;"><i class="fas fa-paper-plane"></i> Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard">
+        <div class="container">
+            <div class="dash-header">
+                <div class="dash-welcome"><h2>Welcome back, <span id="dashUserName">User</span></h2><p>Here's your marketing performance overview</p></div>
+                <div style="display:flex;gap:10px;">
+                    <button class="btn btn-ghost btn-sm" onclick="showPage('home')"><i class="fas fa-arrow-left"></i> Back to Site</button>
+                    <button class="btn btn-danger btn-sm" onclick="handleLogout()"><i class="fas fa-right-from-bracket"></i> Logout</button>
+                </div>
+            </div>
+            <div class="dash-stats">
+                <div class="dash-stat-card"><div class="dash-stat-icon" style="background:var(--accent-glow);color:var(--accent);"><i class="fas fa-bullhorn"></i></div><div class="dash-stat-value" id="dashCampaigns">0</div><div class="dash-stat-label">Active Campaigns</div></div>
+                <div class="dash-stat-card"><div class="dash-stat-icon" style="background:var(--success-bg);color:var(--success);"><i class="fas fa-users"></i></div><div class="dash-stat-value" id="dashLeads">0</div><div class="dash-stat-label">Total Leads</div></div>
+                <div class="dash-stat-card"><div class="dash-stat-icon" style="background:rgba(139,92,246,0.12);color:#a78bfa;"><i class="fas fa-image"></i></div><div class="dash-stat-value" id="dashMedia">0</div><div class="dash-stat-label">Media Files</div></div>
+                <div class="dash-stat-card"><div class="dash-stat-icon" style="background:rgba(236,72,153,0.12);color:#f472b6;"><i class="fas fa-arrow-trend-up"></i></div><div class="dash-stat-value" id="dashROI">0%</div><div class="dash-stat-label">Avg. ROI</div></div>
+            </div>
+            <div class="dash-grid" style="grid-template-columns:1fr 1fr 1fr;">
+                <div class="dash-card">
+                    <div class="dash-card-title">Recent Activity</div>
+                    <div class="activity-list" id="activityList"></div>
+                </div>
+                <div class="dash-card">
+                    <div class="dash-card-title">Current Plan</div>
+                    <div class="plan-current" id="currentPlanDisplay">
+                        <div class="plan-current-icon" style="background:var(--accent-glow);color:var(--accent);"><i class="fas fa-medal"></i></div>
+                        <div class="plan-current-info"><div class="plan-current-name">No Plan</div><div class="plan-current-price">Select a plan to get started</div></div>
+                    </div>
+                    <button class="btn btn-outline-accent btn-sm" style="width:100%;margin-bottom:12px;" onclick="showPage('home','#plans')"><i class="fas fa-arrow-up-right-from-square"></i> Change Plan</button>
+                    <div style="margin-top:20px;">
+                        <div class="dash-card-title" style="font-size:15px;">Quick Actions</div>
+                        <div style="display:flex;flex-direction:column;gap:8px;">
+                            <button class="btn btn-ghost btn-sm" style="justify-content:flex-start;" onclick="showToast('info','Campaign creator coming soon!')"><i class="fas fa-plus"></i> New Campaign</button>
+                            <button class="btn btn-ghost btn-sm" style="justify-content:flex-start;" onclick="showPage('home','#media')"><i class="fas fa-upload"></i> Upload Media</button>
+                            <button class="btn btn-ghost btn-sm" style="justify-content:flex-start;" onclick="showPage('profile');populateProfile();"><i class="fas fa-user"></i> My Profile</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="dash-card">
+                    <div class="dash-card-title">Purchase History</div>
+                    <div id="purchaseHistory">
+                        <div class="empty-state"><i class="fas fa-receipt"></i><p>No purchase history yet</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFILE PAGE -->
+    <section id="profilePage">
+        <div class="container">
+            <div class="profile-container">
+                <div class="profile-top-bar">
+                    <button class="btn btn-ghost btn-sm" onclick="showPage('home')"><i class="fas fa-arrow-left"></i> Back to Site</button>
+                    <button class="btn btn-danger btn-sm" onclick="handleLogout()"><i class="fas fa-right-from-bracket"></i> Logout</button>
+                </div>
+                <div class="profile-header">
+                    <div class="profile-avatar-wrapper">
+                        <div class="profile-avatar" id="profileAvatarDisplay">
+                            <i class="fas fa-user default-icon" id="profileDefaultIcon"></i>
+                            <img id="profileAvatarImg" src="" alt="Profile" style="display:none;" />
+                        </div>
+                        <div class="profile-avatar-overlay" onclick="document.getElementById('pfpInput').click()">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <input type="file" id="pfpInput" accept="image/jpeg,image/png,image/gif,image/webp" style="display:none;" onchange="uploadPfp(this)" />
+                    </div>
+                    <div>
+                        <div class="profile-name" id="profileName">User</div>
+                        <div class="profile-email" id="profileEmail">user@email.com</div>
+                        <div class="profile-meta" id="profileJoined">Member since —</div>
+                        <div class="profile-plan-badge" id="profilePlanBadge" style="display:none;"><i class="fas fa-star"></i> <span id="profilePlanText"></span></div>
+                    </div>
+                </div>
+                <div class="profile-section">
+                    <div class="profile-section-title">Edit Profile</div>
+                    <div class="form-row">
+                        <div class="form-group"><label for="profFirstName">First Name</label><input type="text" id="profFirstName" placeholder="John" /></div>
+                        <div class="form-group"><label for="profLastName">Last Name</label><input type="text" id="profLastName" placeholder="Doe" /></div>
+                    </div>
+                    <div class="form-group"><label for="profCompany">Company</label><input type="text" id="profCompany" placeholder="Your Company" /></div>
+                    <button class="btn btn-primary" onclick="saveProfile()" style="margin-top:8px;"><i class="fas fa-save"></i> Save Changes</button>
+                </div>
+                <div class="profile-section">
+                    <div class="profile-section-title">Account Information</div>
+                    <div class="profile-info-row"><span class="profile-info-label">Email</span><span class="profile-info-value" id="profInfoEmail">—</span></div>
+                    <div class="profile-info-row"><span class="profile-info-label">Role</span><span class="profile-info-value" id="profInfoRole">—</span></div>
+                    <div class="profile-info-row"><span class="profile-info-label">Joined</span><span class="profile-info-value" id="profInfoJoined">—</span></div>
+                    <div class="profile-info-row"><span class="profile-info-label">Current Plan</span><span class="profile-info-value" id="profInfoPlan">None</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOGIN MODAL -->
+    <div class="modal-overlay" id="loginModal" role="dialog" aria-modal="true">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal('login')"><i class="fas fa-xmark"></i></button>
+            <h2>Welcome Back</h2>
+            <p class="modal-subtitle">Log in to access your marketing dashboard</p>
+            <form onsubmit="handleLogin(event)">
+                <div class="form-group"><label for="loginEmail">Email Address</label><input type="email" id="loginEmail" placeholder="you@company.com" required /><div class="form-error">Please enter a valid email</div></div>
+                <div class="form-group"><label for="loginPassword">Password</label><input type="password" id="loginPassword" placeholder="Enter your password" required minlength="6" /><div class="form-error">Password must be at least 6 characters</div></div>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                    <label class="form-check" style="margin:0;"><input type="checkbox" checked /> Remember me</label>
+                    <a href="#" style="font-size:13px;color:var(--accent);font-weight:600;" onclick="showToast('info','Password reset link sent to your email')">Forgot password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg"><i class="fas fa-right-to-bracket"></i> Log In</button>
+            </form>
+            <div class="modal-switch">Don't have an account? <a onclick="switchModal('login','register')">Sign up free</a></div>
+        </div>
+    </div>
+
+    <!-- REGISTER MODAL -->
+    <div class="modal-overlay" id="registerModal" role="dialog" aria-modal="true">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal('register')"><i class="fas fa-xmark"></i></button>
+            <h2>Create Your Account</h2>
+            <p class="modal-subtitle">Start your free 14-day trial — no credit card required</p>
+            <form onsubmit="handleRegister(event)">
+                <div class="form-row">
+                    <div class="form-group"><label for="regFirstName">First Name</label><input type="text" id="regFirstName" placeholder="John" required /><div class="form-error">Required</div></div>
+                    <div class="form-group"><label for="regLastName">Last Name</label><input type="text" id="regLastName" placeholder="Doe" required /><div class="form-error">Required</div></div>
+                </div>
+                <div class="form-group"><label for="regEmail">Email Address</label><input type="email" id="regEmail" placeholder="you@company.com" required /><div class="form-error">Please enter a valid email</div></div>
+                <div class="form-group"><label for="regPassword">Password</label><input type="password" id="regPassword" placeholder="Minimum 6 characters" required minlength="6" /><div class="form-error">Password must be at least 6 characters</div></div>
+                <div class="form-group"><label for="regCompany">Company (optional)</label><input type="text" id="regCompany" placeholder="Your Company" /></div>
+                <label class="form-check"><input type="checkbox" required id="regTerms" /> I agree to the <a href="#" style="color:var(--accent);">Terms of Service</a> and <a href="#" style="color:var(--accent);">Privacy Policy</a></label>
+                <button type="submit" class="btn btn-primary btn-lg"><i class="fas fa-user-plus"></i> Create Account</button>
+            </form>
+            <div class="modal-switch">Already have an account? <a onclick="switchModal('register','login')">Log in</a></div>
+        </div>
+    </div>
+
+    <!-- CHECKOUT MODAL -->
+    <div class="modal-overlay" id="checkoutModal" role="dialog" aria-modal="true">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal('checkout')"><i class="fas fa-xmark"></i></button>
+            <h2>Confirm Your Plan</h2>
+            <p class="modal-subtitle">Review your selection before proceeding</p>
+            <div class="checkout-summary" id="checkoutSummary"></div>
+            <div class="form-group"><label for="cardNumber">Card Number (simulation)</label><input type="text" id="cardNumber" placeholder="4242 4242 4242 4242" maxlength="19" /></div>
+            <div class="form-row">
+                <div class="form-group"><label for="cardExpiry">Expiry</label><input type="text" id="cardExpiry" placeholder="MM/YY" maxlength="5" /></div>
+                <div class="form-group"><label for="cardCVC">CVC</label><input type="text" id="cardCVC" placeholder="123" maxlength="4" /></div>
+            </div>
+            <button class="btn btn-primary btn-lg" onclick="processPayment()" style="margin-top:8px;width:100%;"><i class="fas fa-lock"></i> Complete Purchase</button>
+            <p style="text-align:center;font-size:11px;color:var(--fg-dim);margin-top:12px;"><i class="fas fa-shield-halved"></i> Simulated payment — no real charges.</p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="siteFooter">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo" style="margin-bottom:4px;">Elevate<span class="dot"></span></div>
+                    <p>Precision marketing tools that help businesses grow faster with data-driven campaigns and intelligent automation.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="footer-social" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                        <a href="#" class="footer-social" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="footer-social" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="footer-social" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col"><h4>Product</h4><a href="#features" data-nav>Features</a><a href="#plans" data-nav>Pricing</a><a href="#media" data-nav>Media Hub</a><a href="#">Integrations</a><a href="#">Changelog</a></div>
+                <div class="footer-col"><h4>Company</h4><a href="#">About Us</a><a href="#">Careers</a><a href="#contact" data-nav>Contact</a><a href="#">Blog</a><a href="#">Press Kit</a></div>
+                <div class="footer-col"><h4>Support</h4><a href="#">Help Center</a><a href="#">Documentation</a><a href="#">API Reference</a><a href="#">Status Page</a><a href="#">Security</a></div>
+            </div>
+            <div class="footer-bottom">
+                <span>2025 Elevate Marketing. All rights reserved.</span>
+                <div style="display:flex;gap:24px;"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Cookie Settings</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>
